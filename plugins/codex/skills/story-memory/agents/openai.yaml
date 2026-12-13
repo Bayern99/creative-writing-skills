@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Memory"
+  short_description: "Fact extraction, context handoffs, KB layout, and issue tracking"
+  default_prompt: "Use $creative-writing-skills:story-memory to record settled canon and character state in kb/."

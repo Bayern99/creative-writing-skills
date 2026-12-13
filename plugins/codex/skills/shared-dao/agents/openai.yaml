@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shared Vocabulary"
+  short_description: "Maintain canonical story terms, aliases, and vocab files"
+  default_prompt: "Use $creative-writing-skills:shared-dao to align canonical story terms in kb/vocab.md."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Layers"
+  short_description: "Organize durable story docs across AGENTS.md, KB, and work/"
+  default_prompt: "Use $creative-writing-skills:knowledge-layers to place and structure this story knowledge."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explore and Engage"
+  short_description: "Investigate options while sharing reads and next questions"
+  default_prompt: "Use $creative-writing-skills:explore-and-engage to explore directions for this story decision."

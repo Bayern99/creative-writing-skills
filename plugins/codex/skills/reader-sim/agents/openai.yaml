@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reader Simulation"
+  short_description: "Simulate a first-time reader's moment-by-moment reaction"
+  default_prompt: "Use $creative-writing-skills:reader-sim to react to this draft as a first-time reader."

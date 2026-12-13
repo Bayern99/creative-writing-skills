@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Simulation"
+  short_description: "Run in-character dialogue to test voice and relationships"
+  default_prompt: "Use $creative-writing-skills:character-sim to test this character's voice in a scene."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intent Modeling"
+  short_description: "Separate literal wording from the author's creative intent"
+  default_prompt: "Use $creative-writing-skills:intent-modeling before planning this scene."

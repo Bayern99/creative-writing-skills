@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Docs Writing Sync"
+  short_description: "Sync selected manuscript files to Google Docs and pull edits back"
+  default_prompt: "Use $creative-writing-skills:writing-sync to sync selected chapters with Google Docs."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Research"
+  short_description: "Research historical, cultural, and domain details for fiction"
+  default_prompt: "Use $creative-writing-skills:creative-research to fact-check the real-world details in this scene."

@@ -1,0 +1,40 @@
+{
+  "name": "creative-writing-skills",
+  "version": "0.11.5",
+  "description": "Creative partner, craft skills, and editorial review workflows for novels, short stories, and serial fiction.",
+  "author": {
+    "name": "Jimmy Yao (Codex packaging by Bayern99)",
+    "url": "https://github.com/Bayern99/creative-writing-skills"
+  },
+  "homepage": "https://github.com/Bayern99/creative-writing-skills/tree/main/plugins/codex",
+  "repository": "https://github.com/Bayern99/creative-writing-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "creative-writing",
+    "fiction",
+    "novel",
+    "storytelling",
+    "editing",
+    "critique",
+    "worldbuilding",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Creative Writing Skills",
+    "shortDescription": "Creative partner, craft skills, and editorial review for fiction.",
+    "longDescription": "Write novels, short stories, and serial fiction with a creative partner that keeps your voice, runs structured editorial reviews and reader simulations, and maintains a durable story knowledge base. Ships 24 Codex-native skills with openai.yaml metadata plus optional TOML custom subagents for parallel review and drafting lanes.",
+    "developerName": "Bayern99 (upstream: haowjy)",
+    "category": "Creativity",
+    "websiteURL": "https://github.com/Bayern99/creative-writing-skills",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $creative-writing-skills:project-setup to initialize my fiction project's AGENTS.md, kb/ layout, and style files.",
+      "Use $creative-writing-skills:creative-writing-muse to brainstorm, plan, and draft the next scene in my voice.",
+      "Use $creative-writing-skills:story-review to run an editorial review on my latest chapter draft."
+    ]
+  }
+}

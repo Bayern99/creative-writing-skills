@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Interview"
+  short_description: "Sharpen open creative decisions through targeted questions"
+  default_prompt: "Use $creative-writing-skills:grill to pressure-test this plot or character decision."

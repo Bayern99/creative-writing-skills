@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-writing-skills",
+  "displayName": "Creative Writing",
+  "version": "0.11.5",
+  "description": "Creative partner, craft skills, and specialist subagents for novels, short stories, and serial fiction—drafting, critique, reader simulation, and story KB.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Set up my fiction project with /project-setup",
+    "Start a story session with /creative-writing-muse to brainstorm and draft",
+    "Run an editorial review on my latest chapter draft with /story-review"
+  ],
+  "author": {
+    "name": "Jimmy Yao (Antigravity packaging by Bayern99)",
+    "url": "https://github.com/Bayern99/creative-writing-skills"
+  },
+  "homepage": "https://github.com/Bayern99/creative-writing-skills",
+  "repository": "https://github.com/Bayern99/creative-writing-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "creative-writing",
+    "fiction",
+    "novel",
+    "storytelling",
+    "editing",
+    "critique",
+    "worldbuilding",
+    "skills",
+    "subagents"
+  ]
+}

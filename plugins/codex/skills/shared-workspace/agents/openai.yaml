@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shared Workspace Safety"
+  short_description: "Work safely alongside parallel edits in a shared project tree"
+  default_prompt: "Use $creative-writing-skills:shared-workspace before editing in a dirty workspace."

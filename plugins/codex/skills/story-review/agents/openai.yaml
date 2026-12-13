@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Review"
+  short_description: "Editorial review, developmental/line/copy edits, and craft critique"
+  default_prompt: "Use $creative-writing-skills:story-review to run an editorial review on this chapter draft."

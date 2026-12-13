@@ -1,0 +1,6 @@
+interface:
+  display_name: "Creative Writing Muse"
+  short_description: "Full creative partner for planning, drafting, critique, and story KB"
+  default_prompt: "Use $creative-writing-skills:creative-writing-muse to work with me on my story."
+policy:
+  allow_implicit_invocation: false

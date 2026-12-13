@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Writing Craft"
+  short_description: "Prose modes, scene construction, style, voice, and genre craft"
+  default_prompt: "Use $creative-writing-skills:creative-writing-craft to draft or revise this scene in my project's voice."

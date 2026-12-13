@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intentional Prose Hygiene"
+  short_description: "Strip default LLM phrasing from notes, briefs, and KB docs"
+  default_prompt: "Use $creative-writing-skills:llm-writing to tighten this note or KB page."

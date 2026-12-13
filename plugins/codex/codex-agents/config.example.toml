@@ -1,0 +1,13 @@
+# Sample .codex/config.toml snippet for a creative writing project.
+# Merge these keys into your story project's .codex/config.toml (after trusting the project).
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 6
+# Optional: override the default model or reasoning effort for spawned subagents.
+# Leaving these unset inherits your active Codex session model.
+# default_subagent_model = "gpt-6.2-sol"
+# default_subagent_reasoning_effort = "high"
+
+[plugins."creative-writing-skills@creative-writing-skills"]
+enabled = true

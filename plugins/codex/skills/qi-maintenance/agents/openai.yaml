@@ -1,0 +1,6 @@
+interface:
+  display_name: "Context Maintenance"
+  short_description: "Keep colocated AGENTS.md and .context/ docs accurate after edits"
+  default_prompt: "Use $creative-writing-skills:qi-maintenance to update AGENTS.md after these story changes."
+policy:
+  allow_implicit_invocation: false

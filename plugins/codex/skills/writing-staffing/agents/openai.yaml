@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Staffing"
+  short_description: "Assign specialist lanes, skill loads, and review rounds"
+  default_prompt: "Use $creative-writing-skills:writing-staffing to plan specialist review or drafting lanes."

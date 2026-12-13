@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atlas Visual Guide"
+  short_description: "Build browsable HTML maps, walkthroughs, and catch-up pages"
+  default_prompt: "Use $creative-writing-skills:atlas to build a browsable visual map or walkthrough for my story."

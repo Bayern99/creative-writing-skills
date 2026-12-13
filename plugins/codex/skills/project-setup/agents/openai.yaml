@@ -1,0 +1,6 @@
+interface:
+  display_name: "Project Setup"
+  short_description: "One-time guided setup for AGENTS.md, kb/, and style files"
+  default_prompt: "Use $creative-writing-skills:project-setup to set up my creative writing project."
+policy:
+  allow_implicit_invocation: false

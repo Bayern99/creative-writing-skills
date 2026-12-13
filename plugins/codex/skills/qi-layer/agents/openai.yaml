@@ -1,0 +1,4 @@
+interface:
+  display_name: "AGENTS.md Authoring"
+  short_description: "Keep AGENTS.md and .context/ concise and high-signal"
+  default_prompt: "Use $creative-writing-skills:qi-layer to draft or refine this project's AGENTS.md."

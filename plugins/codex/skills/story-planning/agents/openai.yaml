@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Planning"
+  short_description: "Direction, brainstorming, outlining, and story architecture"
+  default_prompt: "Use $creative-writing-skills:story-planning to brainstorm and outline the next arc."

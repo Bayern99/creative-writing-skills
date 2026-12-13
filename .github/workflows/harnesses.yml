@@ -1,0 +1,35 @@
+name: Native Harnesses (Antigravity & Codex)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-harnesses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check committed Antigravity & Codex outputs are up to date
+        run: python3 scripts/build_harnesses.py --check
+
+      - name: Validate Antigravity & Codex manifests, frontmatter, tools, TOMLs, and refs
+        run: python3 scripts/check_harnesses.py
+
+      - name: Smoke-test Codex custom subagent installer
+        run: |
+          tmp=$(mktemp -d)
+          python3 scripts/install_codex_agents.py --project "$tmp"
+          test "$(ls -1 "$tmp/.codex/agents"/*.toml | wc -l)" -eq 16
+          python3 scripts/install_codex_agents.py --project "$tmp" --symlink
+          test -L "$tmp/.codex/agents/critic.toml"
+          python3 scripts/install_codex_agents.py --project "$tmp" --uninstall
+          test "$(ls -1 "$tmp/.codex/agents" | wc -l)" -eq 0
+          rm -rf "$tmp"

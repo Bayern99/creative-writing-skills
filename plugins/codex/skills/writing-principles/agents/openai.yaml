@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Principles"
+  short_description: "Reader reward channels, taste discipline, and AI antipatterns"
+  default_prompt: "Use $creative-writing-skills:writing-principles to evaluate and elevate this prose."

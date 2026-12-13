@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Workflow"
+  short_description: "End-to-end story lifecycle: intent, draft, critique, verdict, KB"
+  default_prompt: "Use $creative-writing-skills:story-workflow to carry this chapter from brief to settled draft."

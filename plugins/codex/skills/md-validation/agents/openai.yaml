@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown Validation"
+  short_description: "Check KB links, cross-references, and Mermaid diagrams"
+  default_prompt: "Use $creative-writing-skills:md-validation to validate links and diagrams across kb/."
